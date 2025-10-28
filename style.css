@@ -1,0 +1,17 @@
+/* ===Estilo geral=== */
+body{
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient( bottom, #ffffff, #f0f8ff);
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===Cabeçalho=== */
+h1{
+    text-align: center;
+    background: linear-gradient(90deg, #009739, #ffdf00, #002776);
+    color: white;
+    padding: 20px;
+    margin: 0;
+}
